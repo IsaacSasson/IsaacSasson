@@ -1,3 +1,7 @@
+# Isaac Sasson
+
+Full-stack developer and CS student at Monmouth University. Portfolio, projects, and resume: **[isaacsasson.com](https://isaacsasson.com)**
+
 # 💫 About Me:
 🔭 I’m currently working on a workout app called XPStrength<br>🌱 I’m currently learning AI/ML techniques<br>💬 Ask me about anything!<br>⚡ Fun fact: I love anything AI-related!
 
